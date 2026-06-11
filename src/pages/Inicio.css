@@ -1,0 +1,12 @@
+.contenedor {
+    text-align:center;
+    margin-top: 30px
+
+}
+
+.fotoPerfil {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+}

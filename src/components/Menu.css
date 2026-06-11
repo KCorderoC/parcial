@@ -1,0 +1,17 @@
+ion-menu {
+
+    --width: 260px;
+
+}
+
+ion-item {
+
+    font-size: 18px;
+
+}
+
+ion-title {
+
+    text-align: center;
+
+}

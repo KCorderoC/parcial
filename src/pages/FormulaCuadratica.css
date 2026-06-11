@@ -1,0 +1,12 @@
+.contenedorInputs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.formulaImagen {
+    width: 100%;
+    max-width: 400px;
+    display: block;
+    margin: 0 auto 20px auto;
+}

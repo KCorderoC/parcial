@@ -1,0 +1,12 @@
+ion-card {
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+ion-input {
+    margin-bottom: 15px;
+}
+
+ion-button {
+    margin-bottom: 20px
+}
